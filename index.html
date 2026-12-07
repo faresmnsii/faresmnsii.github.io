@@ -1,0 +1,293 @@
+<!-- test -->
+<p>{ok}</p><!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fares Mansouri · Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d0f14;--bg2:#13161d;--card:#171b24;--line:#262c38;--ink:#eceff4;--mute:#9aa3b2;--acc:#6c9bff;--acc2:#4a78e8;--warn:#ff7f5c;--mono:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(40px,6vw,80px) 0;border-top:1px solid var(--line)}
+h2{font:700 clamp(26px,3.4vw,36px)/1.1 Inter,sans-serif;margin:0 0 8px;text-wrap:balance}
+.cmd{font:600 14px var(--mono);color:var(--acc);margin-bottom:6px}
+.cmd b{color:var(--mute);font-weight:400}
+.lead{color:var(--mute);max-width:640px;margin:0 0 28px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(13,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:58px}
+.prompt{font:600 14px var(--mono);color:var(--acc);white-space:nowrap}
+.prompt span{color:var(--mute)}
+.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;font:500 14px var(--mono);color:var(--mute);text-decoration:none;padding:8px 10px;border-radius:6px;white-space:nowrap}
+.links a i{font-style:normal;color:var(--acc2);margin-right:4px}
+.links a:hover,.links a.on{color:var(--ink);background:var(--card)}
+@media(max-width:820px){.prompt{display:none}.links{margin-left:0}}
+</style>
+<nav>
+  <div class="wrap">
+    <div class="prompt">fares@portfolio<span>:~$</span></div>
+    <div class="links" id="links">
+      <a href="#accueil"><i>0</i>accueil</a>
+      <a href="#projets"><i>1</i>projets</a>
+      <a href="#competences"><i>2</i>compétences</a>
+      <a href="#parcours"><i>3</i>parcours</a>
+      <a href="#contact"><i>4</i>contact</a>
+    </div>
+  </div>
+</nav>
+
+<style>
+.hero{padding:clamp(36px,6vw,84px) 0 clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hi{font:600 15px var(--mono);color:var(--acc)}
+.name{font:800 clamp(40px,6.4vw,68px)/1.02 Inter,sans-serif;margin:10px 0 14px;letter-spacing:-1px}
+.role{font-size:clamp(17px,2vw,20px);color:var(--ink);margin:0 0 18px;max-width:30ch}
+.status{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.pill{font:600 13px var(--mono);padding:6px 11px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.pill.go{color:var(--warn);border-color:rgba(255,127,92,.4);background:rgba(255,127,92,.08)}
+.pill.go::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--warn);margin-right:7px;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.25}}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:var(--card)}
+.btn.main{background:var(--acc);color:#0a1430;border-color:var(--acc)}
+.term{background:#090b10;border:1px solid var(--line);border-radius:12px;box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 0 1px rgba(108,155,255,.08);overflow:hidden}
+.term .bar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid var(--line);background:#11141b}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#2c3240}
+.term .bar i:first-child{background:#e2675b}.term .bar i:nth-child(2){background:#e8b44b}.term .bar i:nth-child(3){background:#3fc07a}
+.term .bar span{margin-left:auto;font:12px var(--mono);color:var(--mute)}
+.term pre{margin:0;padding:18px 18px 22px;font:13.5px/1.7 var(--mono);color:var(--ink);white-space:pre-wrap;min-height:330px}
+.term .p{color:var(--acc)}.term .k{color:var(--mute)}.term .w{color:var(--warn)}
+.cursor{display:inline-block;width:8px;height:16px;background:var(--acc);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.term pre{min-height:0}}
+</style>
+<header class="hero" id="accueil">
+  <div class="wrap">
+    <div>
+      <div class="hi">$ whoami</div>
+      <h1 class="name">Fares Mansouri</h1>
+      <p class="role">Étudiant en Bachelor Cybersécurité &amp; Ethical Hacking à l'EFREI Paris.</p>
+      <div class="status">
+        <span class="pill go">Stage · avril – juin 2027</span>
+        <span class="pill go">Alternance · septembre 2027</span>
+        <span class="pill">Île-de-France</span>
+      </div>
+      <div class="cta">
+        <a class="btn main" href="#contact">Me contacter</a>
+        <a class="btn" href="#projets">Voir mes projets</a>
+      </div>
+    </div>
+    <div class="term" aria-label="Terminal de présentation">
+      <div class="bar"><i></i><i></i><i></i><span>fares@portfolio: ~</span></div>
+      <pre id="typed"></pre>
+    </div>
+  </div>
+</header>
+
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--mute);font:500 14px var(--mono)}
+.filters button.on{background:var(--acc);color:#0a1430;border-color:var(--acc)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.card .top{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.card h3{margin:0;font-size:18px;line-height:1.25}
+.card .yr{font:600 13px var(--mono);color:var(--mute);flex:none}
+.card .ctx{font:600 13px var(--mono);color:var(--acc)}
+.card p{margin:0;color:#c5cbd6;font-size:15px}
+.card ul{margin:0;padding-left:18px;color:#c5cbd6;font-size:15px}
+.card li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px}
+.tags span{font:12px var(--mono);padding:3px 8px;border-radius:5px;background:#10131a;color:var(--mute);border:1px solid var(--line)}
+.card details summary{cursor:pointer;font:600 14px var(--mono);color:var(--acc);list-style:none;min-height:32px;display:flex;align-items:center}
+.card details summary::before{content:"> ";white-space:pre}
+.card details[open] summary::before{content:"v ";}
+</style>
+<section class="band" id="projets">
+  <div class="wrap">
+    <div class="cmd">$ ls ~/projets <b># ce que j'ai réellement fait</b></div>
+    <h2>Projets &amp; expériences</h2>
+    <p class="lead">Stages, missions terrain et projets d'équipe. Ouvre une carte pour le détail.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<style>
+.skills{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.box h3{margin:0 0 4px;font-size:18px}
+.box .sub{font:13px var(--mono);color:var(--mute);margin-bottom:16px}
+.sk{padding:12px 0;border-top:1px solid var(--line)}
+.sk:first-of-type{border-top:0;padding-top:0}
+.sk b{display:block;font-size:15px;margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{font:13px var(--mono);padding:4px 9px;border-radius:6px;border:1px solid var(--line);color:#c5cbd6}
+.box.done{border-color:rgba(108,155,255,.45)}
+.box.done .chips span{border-color:rgba(108,155,255,.4);color:var(--ink);background:rgba(108,155,255,.08)}
+.langs{margin-top:20px;display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:760px){.skills{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="competences">
+  <div class="wrap">
+    <div class="cmd">$ cat competences.txt</div>
+    <h2>Compétences</h2>
+    <p class="lead">Séparées honnêtement entre ce que j'ai utilisé en entreprise et ce que j'ai étudié en cours.</p>
+    <div class="skills">
+      <div class="box done">
+        <h3>Mises en pratique</h3>
+        <div class="sub">utilisées en stage ou sur le terrain</div>
+        <div id="skDone"></div>
+      </div>
+      <div class="box">
+        <h3>Étudiées en cours</h3>
+        <div class="sub">EFREI Paris · Bac Pro Systèmes Numériques</div>
+        <div id="skCourse"></div>
+      </div>
+    </div>
+    <div class="langs"><span class="pill">Anglais · B2</span></div>
+  </div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:66px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:28px;padding:0 0 26px;position:relative}
+.tl .y{font:700 15px var(--mono);color:var(--acc);text-align:right;padding-top:1px}
+.tl li::after{content:"";position:absolute;left:61px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.tl li.next::after{border-color:var(--warn);background:rgba(255,127,92,.2)}
+.tl li.next .y{color:var(--warn)}
+.tl h3{margin:0;font-size:17px}
+.tl p{margin:2px 0 0;color:var(--mute);font-size:15px}
+</style>
+<section class="band" id="parcours">
+  <div class="wrap">
+    <div class="cmd">$ history | tail</div>
+    <h2>Parcours</h2>
+    <p class="lead">Du câblage au code, puis vers la cybersécurité.</p>
+    <ol class="tl" id="tl"></ol>
+  </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;align-items:start}
+.cl{display:flex;flex-direction:column;gap:12px}
+.cl a,.cl div{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
+.cl small{font:12px var(--mono);color:var(--mute);text-transform:lowercase}
+.cl strong{font:600 16px var(--mono);word-break:break-all}
+.cl a:hover{border-color:var(--acc)}
+.pitch{background:linear-gradient(160deg,rgba(108,155,255,.14),rgba(108,155,255,0) 70%),var(--card);border:1px solid var(--line);border-radius:12px;padding:24px}
+.tbtn{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--acc);background:transparent;color:var(--acc);font:600 14px var(--mono)}
+.tbtn.full{background:var(--acc);color:#0a1430}
+.pitch h3{margin:0 0 10px;font-size:20px}
+.pitch p{margin:0 0 10px;color:#c5cbd6}
+footer{border-top:1px solid var(--line);padding:22px 0 30px;font:13px var(--mono);color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+@media(max-width:760px){.contact{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="contact">
+  <div class="wrap">
+    <div class="cmd">$ ./contact.sh</div>
+    <h2>Contact</h2>
+    <p class="lead">Je cherche un stage d'avril à juin 2027, puis une alternance à partir de septembre 2027.</p>
+    <div class="contact">
+      <div class="cl">
+        <div><small>e-mail</small><strong>faresmansouri.pro@gmail.com</strong></div>
+        <a href="https://www.linkedin.com/in/far%C3%A8s-mansouri/"><small>linkedin</small><strong>linkedin.com/in/farès-mansouri</strong></a>
+        <div><small>zone</small><strong>Île-de-France et périphérie</strong></div>
+      </div>
+      <div class="pitch">
+        <h3>Ce que je cherche</h3>
+        <p>Une équipe en cybersécurité, en administration systèmes et réseaux ou en support IT, avec de vraies infrastructures à protéger.</p>
+        <p>J'arrive avec de l'expérience terrain en réseau, un stage sur un ERP en entreprise et l'envie d'apprendre vite.</p>
+        <button class="tbtn full" id="cpMail">Copier mon e-mail</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© 2026 Fares Mansouri</span><span>Raccourcis : touches 0 à 4</span></div></footer>
+
+<script>
+{
+const P=[
+ {t:"ERP sur mesure pour un laboratoire",ctx:"Stage · LBVET, Alger",y:"2026",cat:"dev",
+  p:"Développement d'un ERP pour un laboratoire pharmaceutique vétérinaire, en équipe de 5 étudiants.",
+  d:["Modélisation de la base de données (MCD/MLD), puis implémentation sous PostgreSQL / Supabase","Structuration des données clients, commandes, factures, stocks et paie","4 besoins métiers couverts : paie, TVA, stocks, cycle commande → livraison → facture","Rythme hybride : 2 semaines sur site, 2 semaines en télétravail, point d'équipe hebdomadaire"],
+  tags:["PostgreSQL","Supabase","React","Node.js","Git"]},
+ {t:"Réseaux pour événements sportifs",ctx:"Technicien réseau & support · PW3",y:"2025",cat:"reseau",
+  p:"Déploiement de réseaux temporaires pour des événements de la Fédération Française de Football et de la Fédération Française de Natation.",
+  d:["Déploiement de réseaux Wi-Fi et filaires sur 5 événements","Résolution de 10 à 15 incidents réseau par jour, en temps réel et sur site","Support technique aux utilisateurs et veille cyber"],
+  tags:["Wi-Fi","Filaire","Dépannage","Support"]},
+ {t:"Détecteur d'intrusion pour salle serveurs",ctx:"Projet d'équipe · 4 étudiants",y:"",cat:"secu",
+  p:"Un détecteur de vibrations et d'ondes de choc, pensé pour une salle serveurs de 12 m².",
+  d:["Construction du détecteur de vibrations et d'ondes de choc","Application associée qui envoie des notifications push en cas d'intrusion","Liaison prévue vers les services de sécurité"],
+  tags:["Capteurs","Notifications push","Sécurité physique"]},
+ {t:"Investigation OSINT",ctx:"Projet de cours · EFREI",y:"",cat:"secu",
+  p:"Recherche d'informations en sources ouvertes sur 4 cibles.",
+  d:["Méthodologie de recherche en sources ouvertes appliquée à 4 cibles","Collecte, recoupement et vérification des informations","Seules les données fiables et recoupées sont retenues"],
+  tags:["OSINT","Méthodologie","Recoupement"]},
+ {t:"Maintenance électrique",ctx:"SEDIF (92)",y:"2024",cat:"reseau",
+  p:"Première expérience terrain, côté équipements électriques et informatiques.",
+  d:["Diagnostic et maintenance d'équipements électriques et informatiques","Installation et câblage de circuits dans le respect des normes de sécurité"],
+  tags:["Diagnostic","Câblage","Normes"]}
+];
+const F=[["tous","Tous"],["secu","Sécurité"],["reseau","Réseau & terrain"],["dev","Dev & données"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fEl=document.getElementById("filters"),gEl=document.getElementById("grid");
+let cur="tous";
+function renderF(){fEl.innerHTML=F.map(([k,l])=>`<button data-k="${k}" class="${k===cur?"on":""}">${l}</button>`).join("")}
+function renderG(){gEl.innerHTML=P.filter(p=>cur==="tous"||p.cat===cur).map(p=>`<article class="card"><div class="top"><h3>${esc(p.t)}</h3><span class="yr">${p.y}</span></div><div class="ctx">${esc(p.ctx)}</div><p>${esc(p.p)}</p><details><summary>détails</summary><ul>${p.d.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></details><div class="tags">${p.tags.map(x=>`<span>${esc(x)}</span>`).join("")}</div></article>`).join("")}
+fEl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;renderF();renderG()});
+renderF();renderG();
+
+const SD=[["Bases de données",["PostgreSQL","Supabase"]],["Réseau terrain",["Déploiement Wi-Fi","Réseau filaire","Câblage RJ45","Résolution d'incidents"]],["Support",["Diagnostic hardware","Diagnostic software","Maintenance"]]];
+const SC=[["Sécurité",["Kali Linux","OSINT","Pare-feu","VPN"]],["Systèmes",["Linux","Windows Server","Active Directory","VirtualBox"]],["Réseaux",["TCP/IP","VLAN","Routage","DHCP","DNS","Packet Tracer"]],["Scripting & dev",["Bash","Python","PowerShell","C++","Git / GitHub"]]];
+const sk=a=>a.map(([h,l])=>`<div class="sk"><b>${h}</b><div class="chips">${l.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+document.getElementById("skDone").innerHTML=sk(SD);
+document.getElementById("skCourse").innerHTML=sk(SC);
+
+const T=[["2024","Maintenance électrique · SEDIF","Diagnostic, câblage, normes de sécurité."],["2025","Bac Pro Systèmes Numériques, mention Bien","Lycée La Salle Passy Buzenval."],["2025","Technicien réseau & support · PW3","5 événements sportifs, 10 à 15 incidents résolus par jour."],["2025","Entrée à l'EFREI Paris","Bachelor Cybersécurité & Ethical Hacking (2025 – 2028)."],["2026","Stage ERP · LBVET","Base de données d'un ERP pour un laboratoire, en équipe de 5."],["2027","Stage recherché","D'avril à juin 2027, en systèmes, réseaux ou cybersécurité.",1],["2027","Alternance recherchée","À partir de septembre 2027, pour la 3e année.",1]];
+document.getElementById("tl").innerHTML=T.map(([y,h,p,n])=>`<li class="${n?"next":""}"><span class="y">${y}</span><div><h3>${h}</h3><p>${p}</p></div></li>`).join("");
+
+/* terminal */
+const lines=[["p","$ whoami"],["","Fares Mansouri, étudiant cyber à l'EFREI Paris"],["",""],["p","$ cat recherche.txt"],["w","stage      → avril – juin 2027"],["w","alternance → septembre 2027"],["",""],["p","$ ls experiences/"],["","lbvet_erp/   pw3_reseaux/   sedif/"],["",""],["p","$ grep -c incidents pw3.log"],["","10-15 / jour"],["",""],["p","$ _"]];
+const pre=document.getElementById("typed");
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function full(){pre.innerHTML=lines.map(([c,t])=>t==="$ _"?`<span class="p">$ </span><span class="cursor"></span>`:`<span class="${c}">${esc(t)}</span>`).join("\n")}
+if(reduce){full()}else{
+ let i=0,j=0,html="";
+ const tick=()=>{if(i>=lines.length){full();return}
+  const [c,t]=lines[i];
+  if(t==="$ _"){full();return}
+  if(j<=t.length){pre.innerHTML=html+`<span class="${c}">${esc(t.slice(0,j))}</span><span class="cursor"></span>`;j+=c==="p"?1:3;setTimeout(tick,c==="p"?38:14)}
+  else{html+=`<span class="${c}">${esc(t)}</span>\n`;i++;j=0;setTimeout(tick,c==="p"?180:60)}};
+ tick();
+}
+
+const copy=(txt,btn,lab)=>{navigator.clipboard.writeText(txt).then(()=>{btn.textContent="Copié ✓";setTimeout(()=>btn.textContent=lab,1400)}).catch(()=>{btn.textContent="Copie bloquée";setTimeout(()=>btn.textContent=lab,1400)})};
+document.getElementById("cpMail").addEventListener("click",e=>copy("faresmansouri.pro@gmail.com",e.currentTarget,"Copier mon e-mail"));
+
+/* nav: shortcuts + active state */
+const ids=["accueil","projets","competences","parcours","contact"];
+addEventListener("keydown",e=>{if(e.target.matches("input,textarea")||e.metaKey||e.ctrlKey||e.altKey)return;const n=+e.key;if(e.key>="0"&&e.key<="4"){document.getElementById(ids[n]).scrollIntoView({behavior:reduce?"auto":"smooth"})}});
+const navA=[...document.querySelectorAll("#links a")];
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){navA.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id))}})},{rootMargin:"-45% 0px -50% 0px"});
+ids.forEach(id=>io.observe(document.getElementById(id)));
+}
+</script>
+</body>
+</html>
